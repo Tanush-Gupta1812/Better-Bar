@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Build outputs
+dist/
+dist-ssr/
+src-tauri/target/
+
+# Local / OS / IDE
+*.local
+.DS_Store
+Thumbs.db
+*.log
